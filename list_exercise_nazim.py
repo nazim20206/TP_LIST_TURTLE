@@ -1,0 +1,16 @@
+math = ["charlie","kevin","alice","bob","leo"]
+physics = ["jack", "paolo", "alex", "bob" ,"charlie"]
+new_student=input("add a new student for physics cours: ")
+physics.insert(1,new_student)
+print(physics)
+math.sort()
+physics.sort()
+print(math)
+print(physics)
+new_student2=input("add a new student for physics cours: ")
+physics.append(new_student2)
+print(math)
+print(physics)
+physics.remove(new_student2)
+print(math)
+print(physics)
